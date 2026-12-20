@@ -15,7 +15,7 @@ Google Fonts (Plus Jakarta Sans) needs an internet connection.
 - assets/collage.jpg : brand collage revealed inside the big KRISHNA text in the footer
 
 ## Things you will edit often
-- Phone / WhatsApp number: search for 919425681719 in index.html and js/script.js.
+- Phone / WhatsApp number: search for 919752768737 in index.html and js/script.js.
 - Forms: they open WhatsApp with a ready message (no backend). Message format is in function `wa()` in js/script.js.
 - Reviews: cards with class `rk` in index.html (section id="reviews"). Copy a card, change name, text and the Google review link.
 - Brands: replace images in assets/brands/ (keep the same file names) or edit the `.bt` buttons in index.html.
